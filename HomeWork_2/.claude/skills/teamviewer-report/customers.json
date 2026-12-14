@@ -1,0 +1,45 @@
+{
+  "_help": "UKÁŽKOVÉ, vymyslené dáta. Mapovanie pre tv_report.py. Poradie urcovania zakaznika: device_overrides (podla ID) > group_customers (skupina B) > keywords v nazve zariadenia (C) > keywords v poznamkach (N, zo vsetkych relacii daneho ID) > 'Nezaradené'.",
+  "user_aliases": {
+    "Firma s.r.o.": "Technik A"
+  },
+  "non_customer_groups": [
+    "Moje počítače",
+    "AVS"
+  ],
+  "group_customers": {
+    "FIRMA": "Firma (interné)",
+    "ALFA": "Alfa",
+    "BETA s.r.o.": "Beta s.r.o."
+  },
+  "keywords": [
+    [
+      "\\balfa\\b",
+      "Alfa"
+    ],
+    [
+      "sever|juh|zapad",
+      "Alfa"
+    ],
+    [
+      "\\bbeta[ -]?stav\\b",
+      "Beta s.r.o."
+    ],
+    [
+      "\\bgama\\b",
+      "Gama"
+    ]
+  ],
+  "device_overrides": {
+    "100000001": {
+      "customer": "Firma (interné)",
+      "name": "PC Technik C"
+    },
+    "100000002": {
+      "customer": "Beta s.r.o."
+    }
+  },
+  "internal_customers": [
+    "Firma (interné)"
+  ]
+}

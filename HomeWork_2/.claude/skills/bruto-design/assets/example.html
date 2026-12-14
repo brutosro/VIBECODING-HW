@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ukážka — Bruto UI</title>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/bruto-ui.css?v=20261016-1">
+<link rel="icon" href="https://bruto.sk/favicon.ico">
+</head>
+<body class="bruto">
+<a class="bruto-skip" href="#obsah">Preskočiť na obsah</a>
+
+<div class="bruto-topbar">
+  <div class="bruto-shell">
+    <span class="bruto-topbar-description">Výrobca váh od roku 1993 · Akreditované kalibračné laboratórium ISO/IEC 17025</span>
+    <span><a href="tel:+421317892830">+421 31 789 28 30</a></span>
+  </div>
+</div>
+
+<header class="bruto-header">
+  <div class="bruto-shell bruto-header-inner">
+    <a class="bruto-logo" href="https://bruto.sk/" aria-label="Bruto — úvod"><img src="img/logo.png" width="104" height="68" alt="Bruto"></a>
+    <button class="bruto-menu-toggle" type="button" aria-expanded="false" aria-controls="bruto-navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Menu</span>
+    </button>
+    <nav id="bruto-navigation" class="bruto-navigation" aria-label="Hlavná navigácia">
+      <ul>
+        <li><a href="#" aria-current="page">Prehľad</a></li>
+        <li><a href="#tabulka">Tabuľka</a></li>
+        <li><a href="#formular">Formulár</a></li>
+        <li><a href="https://bruto.sk/">bruto.sk</a></li>
+      </ul>
+    </nav>
+    <a class="bruto-header-cta" href="https://bruto.sk/kontakt/">Kontaktujte nás <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="obsah">
+  <section class="bruto-hero">
+    <div class="bruto-shell">
+      <p class="bruto-eyebrow">Nadpis sekcie</p>
+      <h1>Hlavný nadpis s <span>modrým</span> zvýraznením</h1>
+      <p class="bruto-lead">Úvodný text v tlmenej farbe. Krátko vysvetlí, na čo stránka slúži a čo má návštevník urobiť.</p>
+      <div class="bruto-buttons">
+        <a class="bruto-btn" href="#formular">Hlavná akcia</a>
+        <a class="bruto-btn is-outline" href="#tabulka">Vedľajšia akcia</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bruto-proof" aria-label="Fakty">
+    <div class="bruto-shell bruto-proof-grid">
+      <p class="bruto-proof-item"><strong>od 1993</strong>vlastná výroba váh</p>
+      <p class="bruto-proof-item"><strong>ISO/IEC 17025</strong>akreditované laboratórium</p>
+      <p class="bruto-proof-item is-accent"><strong>24 h</strong>servisná reakcia</p>
+      <p class="bruto-proof-item"><strong>SR + ČR</strong>montáž a servis</p>
+    </div>
+  </section>
+
+  <section class="bruto-section" id="tabulka">
+    <div class="bruto-shell">
+      <p class="bruto-eyebrow">Tabuľka</p>
+      <h2 class="bruto-title">Technické parametre</h2>
+      <p class="bruto-intro">Na mobile sa tabuľka posúva vodorovne a prvý stĺpec ostane viditeľný.</p>
+      <div class="bruto-table">
+        <table>
+          <thead><tr><th>Typ</th><th>Rozmer</th><th class="is-num">Váživosť</th><th class="is-num">Dielik</th><th>Použitie</th></tr></thead>
+          <tbody>
+            <tr><td>MV 18 m</td><td>18 × 3 m</td><td class="is-num">60 t</td><td class="is-num">20 kg</td><td>kamiónová doprava, sklady</td></tr>
+            <tr><td>MV 12 m</td><td>12 × 3 m</td><td class="is-num">40 t</td><td class="is-num">10 kg</td><td>poľnohospodárstvo</td></tr>
+            <tr><td>MV 8 m</td><td>8 × 3 m</td><td class="is-num">30 t</td><td class="is-num">10 kg</td><td>zberné dvory</td></tr>
+            <tr class="is-total"><td>Spolu</td><td></td><td class="is-num">130 t</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bruto-section is-wash" id="formular">
+    <div class="bruto-shell" style="max-width:720px">
+      <div class="bruto-panel">
+        <h2>Formulár</h2>
+        <p class="bruto-note">Polia označené * sú povinné.</p>
+        <form class="bruto-form" action="#" method="post" novalidate>
+          <div class="bruto-form-row">
+            <div class="bruto-field is-required"><label for="f-name">Meno a priezvisko</label><input id="f-name" name="name" autocomplete="name" required></div>
+            <div class="bruto-field is-required is-error"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" aria-invalid="true" aria-describedby="f-email-err" value="zly@"><span class="bruto-field-error" id="f-email-err">Zadajte platný e-mail.</span></div>
+          </div>
+          <div class="bruto-field"><label for="f-type">Typ váhy</label>
+            <select id="f-type" name="type"><option>Mostová váha</option><option>Plošinová váha</option><option>Iné</option></select>
+          </div>
+          <div class="bruto-field is-required"><label for="f-msg">Správa</label><textarea id="f-msg" name="message" required></textarea><span class="bruto-field-help">Napíšte rozmer, váživosť a miesto montáže.</span></div>
+          <label class="bruto-check"><input type="checkbox" name="gdpr" required><span>Súhlasím so <a href="https://bruto.sk/ochrana-sukromia/">spracovaním osobných údajov</a>.</span></label>
+          <div class="bruto-honeypot" aria-hidden="true"><label>Web <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="bruto-btn" type="submit">Odoslať dopyt</button>
+          <p class="bruto-alert is-success" role="status">Ďakujeme, dopyt sme prijali.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="bruto-section">
+    <div class="bruto-shell">
+      <p class="bruto-eyebrow">Karty a FAQ</p>
+      <h2 class="bruto-title">Ďalšie prvky</h2>
+      <ul class="bruto-checklist"><li>Zoznam s červenou fajkou</li><li>Používa sa na výhody a parametre</li></ul>
+      <div class="bruto-cards">
+        <article class="bruto-card"><div class="bruto-card-copy"><h3>Karta</h3><p class="bruto-card-description">Krátky popis karty.</p><p style="margin-top:18px"><a class="bruto-text-link" href="#">Zistiť viac →</a></p></div></article>
+        <article class="bruto-card"><div class="bruto-card-copy"><h3>Karta</h3><p class="bruto-card-description">Krátky popis karty.</p><p style="margin-top:18px"><a class="bruto-text-link" href="#">Zistiť viac →</a></p></div></article>
+        <article class="bruto-card"><div class="bruto-card-copy"><h3>Karta</h3><p class="bruto-card-description">Krátky popis karty.</p><p style="margin-top:18px"><a class="bruto-text-link" href="#">Zistiť viac →</a></p></div></article>
+      </div>
+      <div class="bruto-faq" style="margin-top:48px">
+        <details><summary>Otázka?</summary><p>Odpoveď v tlmenej farbe.</p></details>
+        <details><summary>Ďalšia otázka?</summary><p>Odpoveď.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bruto-footer">
+  <div class="bruto-shell bruto-footer-grid">
+    <div class="bruto-footer-brand">
+      <a href="https://bruto.sk/"><img class="bruto-footer-logo" src="img/logo.png" width="92" height="60" loading="lazy" alt="Bruto"></a>
+      <p>Slovenský výrobca váh a vážiacich systémov od roku 1993. Akreditované kalibračné laboratórium hmotnosti podľa ISO/IEC 17025:2017.</p>
+    </div>
+    <div><h2>Váhy a riešenia</h2><ul>
+      <li><a href="https://bruto.sk/ponuka-vah/">Ponuka váh</a></li>
+      <li><a href="https://bruto.sk/automatizacia-vazenia/">Automatizácia váženia</a></li>
+      <li><a href="https://bruto.sk/servis-a-kalibracia/">Servis a kalibrácia</a></li>
+      <li><a href="https://bruto.sk/o-nas/">O nás</a></li>
+    </ul></div>
+    <div><h2>Kontakt</h2><ul>
+      <li><a href="tel:+421317892830">+421 31 789 28 30</a></li>
+      <li><a href="mailto:bruto@bruto.sk">bruto@bruto.sk</a></li>
+      <li><a href="https://bruto.sk/kontakt/">Poslať dopyt</a></li>
+    </ul></div>
+    <div><h2>Bruto s.r.o.</h2><address>Nová Trnavská 913<br>926 01 Sereď<br>Slovensko</address></div>
+  </div>
+  <div class="bruto-shell bruto-footer-bottom">
+    <span>© 2026 Bruto s.r.o.</span>
+    <span>Registrovaný výrobca váh · člen C.E.C.I.P.</span>
+    <span><a href="https://bruto.sk/ochrana-sukromia/">Ochrana súkromia</a></span>
+  </div>
+</footer>
+<script src="js/bruto-menu.js?v=20261016-1" defer></script>
+</body>
+</html>

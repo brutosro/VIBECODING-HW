@@ -1,0 +1,9 @@
+[project]
+name = "aeu10-mcp"
+version = "0.1.0"
+description = "Read-only MCP server for the aeu10 web hosting (VPS Centrum)"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.20"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
