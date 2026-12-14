@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "aeu10": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "${AEU10_MCP_DIR:-./mcp/aeu10}",
+        "python",
+        "server.py"
+      ],
+      "env": {
+        "AEU10_HOST": "${AEU10_HOST}",
+        "AEU10_SSH_KEY": "${AEU10_SSH_KEY}",
+        "AEU10_KNOWN_HOSTS": "${AEU10_KNOWN_HOSTS}"
+      }
+    }
+  }
+}
